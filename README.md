@@ -6,6 +6,17 @@ Trendyol, Hepsiburada ve n11'in Google Play'deki Türkçe yorumlarını çekip d
 hazır modeli bu veriye uyarlar, sonucu yıldız puanına karşı doğrular ve olumsuz yorumların
 hangi konularda toplandığını çıkarır.
 
+<!-- ozet -->
+## Özet
+
+| | |
+|---|---|
+| **Sorun** | Bir uygulamanın mağaza puanı, kullanıcıların neden şikâyet ettiğini ya da beş yıldız verip altına ne yazdığını söylemiyor. Trendyol, Hepsiburada ve n11 kullanıcıları gerçekte neden memnuniyetsiz? |
+| **Yaklaşım** | Üç uygulamanın 10.457 Google Play yorumunu metin üzerinden duygu ve konuya göre sınıflandırdım; hazır duygu modelini bu veriye uyarlayıp yıldızla uyumunu ölçtüm (%92,3, macro-F1 0,89). |
+| **Bulgu** | Üç uygulamada da en çok konuşulan sorun teslimat ya da fiyat değil, uygulamanın çalışmaması. Öncelikler markaya göre ayrışıyor: n11'de fiyat algısı, Hepsiburada'da iade ve ödeme, Trendyol'da satıcı kalitesi ve kargo. Yüksek yıldızların arkasında da şikâyet saklanıyor. |
+| **Önerilen aksiyon** | Yıldız ortalamasının yanında yorum metnini konu bazında izlemek; ilk öncelik olarak uygulama kararlılığını ele almak, ardından her markanın kendi şikâyet konusuna odaklanmak. Hazır duygu modellerini kullanmadan önce veriyle doğrulamak. |
+<!-- /ozet -->
+
 ## Sonuçlar (02.08.2026 – 04.10.2026, 10.457 yorum)
 
 | | Hepsiburada | Trendyol | n11 |
